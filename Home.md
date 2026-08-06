@@ -1,6 +1,6 @@
 # pandemonium
 
-> *The capital of Hell, rendered in software.*
+> *pandemonium* — all the demons, in one place.
 
 A procedurally-generated, Wolfenstein-3D-style raycaster FPS written in Go with [Ebiten](https://ebitengine.org/) v2, in the visual spirit of the original DOOM.
 
