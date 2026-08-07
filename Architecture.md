@@ -11,7 +11,7 @@ and the simulation can be exercised headlessly, with no graphics in sight.
    splitting: the map is repeatedly cut into sub-regions, a room is carved into each
    leaf, and sibling regions are joined with corridors. A flood-fill reachability
    check guarantees the exit is reachable from the spawn; if it isn't, the level is
-   regenerated. Fully unit-testable in isolation (see [worldgen.md](worldgen.md)).
+   regenerated. Fully unit-testable in isolation (see [World generation](World-generation)).
 
 2. **`internal/sim` â€” simulation.** Player position and facing, movement with solid
    grid collision, billboarded entities, and interaction. State advances one fixed
@@ -20,7 +20,7 @@ and the simulation can be exercised headlessly, with no graphics in sight.
 
 3. **`internal/render` â€” rendering.** The pure CPU rasteriser that reads simulation
    state and produces a frame buffer. It owns no game logic. This is where the
-   raycaster lives (see [raycaster.md](raycaster.md)).
+   raycaster lives (see [Raycaster](Raycaster)).
 
 The world stays a grid, but every tile carries a **floor and ceiling height** in
 wall units, sculpted in quarter-wall steps by the generator (staircases between
@@ -51,7 +51,7 @@ A few supporting packages sit alongside these, all pure and observing inward:
 - **`internal/audio`** synthesises every sound effect and the ambient/music bed
   as raw PCM â€” no files, deterministic. The Ebiten playback that turns PCM into
   sound lives in `internal/gui`, which also pans and attenuates effects by
-  distance and darkens the bed as the run deepens (see [audio.md](audio.md)).
+  distance and darkens the bed as the run deepens (see [Audio](Audio)).
 - **`internal/telemetry`** attaches to the simulation as an observer and turns its
   observations into a cumulative run profile and per-event stream.
 - **`internal/status`** subscribes to that telemetry and posts the on-screen

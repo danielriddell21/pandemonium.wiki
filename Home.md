@@ -6,7 +6,7 @@ A procedurally-generated, Wolfenstein-3D-style raycaster FPS written in Go with 
 
 Every run generates a fresh maze of rooms and corridors — staircases, lifts, raised platforms, the odd open-sky courtyard. Walk it with `WASD`, look with the mouse, dodge the demons, and reach the exit to collapse the level and spawn a new one. Levels are deterministic from their seed.
 
-![pandemonium gameplay](https://raw.githubusercontent.com/danielriddell21/pandemonium/trunk/docs/demos/exploration.gif)
+![pandemonium gameplay](https://raw.githubusercontent.com/danielriddell21/pandemonium/trunk/docs/demos/hero.gif)
 
 ## Documentation
 
